@@ -1,0 +1,15 @@
+# CMake build artifacts
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CTestTestfile.cmake
+
+# Compiled binaries
+*.o
+*.a
+*.so
+*.exe
+demo
