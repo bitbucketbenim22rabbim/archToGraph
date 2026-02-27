@@ -13,3 +13,6 @@ CTestTestfile.cmake
 *.so
 *.exe
 demo
+
+# CodeQL analysis artefacts
+_codeql_detected_source_root
